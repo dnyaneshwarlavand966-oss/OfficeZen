@@ -6,6 +6,10 @@
 
 ## Verified current structure
 
+### Localization and tests
+- `AppStrings.kt` states support for 22 Indian languages plus English, with Marathi translations already present. Navigation labels are localized but currently use generic terms such as Team, Documents and Reports; the redesign should add distinct localized labels for Attendance, People, Office Work and More without breaking existing language coverage.
+- Existing Robolectric Compose test file: `OfficeZenNavigationAndThemeTest.kt`. It verifies responsive breakpoints, bottom-bar selection, expanded drawer subscription shortcut, and theme palettes. It is a suitable place to add new navigation destination and label tests.
+
 ### Navigation
 - Four primary routes: Home, TeamPay, ChaiDocs, MoreAudit.
 - Subscription is a separate shortcut.
