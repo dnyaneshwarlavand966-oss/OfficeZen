@@ -1058,6 +1058,7 @@ fun DashboardHeader(
           MemberRole.OWNER -> strings.roleOwner
           MemberRole.MANAGER -> strings.roleManager
           MemberRole.EMPLOYEE -> strings.roleEmployee
+          MemberRole.ACCOUNTANT -> strings.roleAccountant
           null -> strings.roleOwner
         }
       val subtitle = if (userDesignation.isNotBlank()) "$userDesignation · $roleLabel" else roleLabel
