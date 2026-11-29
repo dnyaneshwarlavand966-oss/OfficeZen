@@ -3,23 +3,23 @@ package com.example.ui.theme
 import androidx.compose.ui.graphics.Color
 
 // Premium Emerald Atelier & Burnished Marigold Palette
-val EmeraldNight = Color(0xFF06332E)
-val EmeraldDeep = Color(0xFF0A4D46)
-val EmeraldPrimary = Color(0xFF0D6258)
-val EmeraldAtelier = Color(0xFF127A6E)
-val EmeraldSoftBg = Color(0xFFE9F4F1)
-val EmeraldContainer = Color(0xFFCBE8E2)
-val EmeraldOnContainer = Color(0xFF06332E)
+val EmeraldNight = Color(0xFF102A5E)
+val EmeraldDeep = Color(0xFF1746B8)
+val EmeraldPrimary = Color(0xFF2457D6)
+val EmeraldAtelier = Color(0xFF4F7EF0)
+val EmeraldSoftBg = Color(0xFFEAF0FF)
+val EmeraldContainer = Color(0xFFDCE6FF)
+val EmeraldOnContainer = Color(0xFF102A5E)
 
 // Warm Alabaster Light Surfaces
-val WarmAlabaster = Color(0xFFF5F4EF)
+val WarmAlabaster = Color(0xFFF5F7FC)
 val AlabasterPure = Color(0xFFFFFFFF)
-val AlabasterSoft = Color(0xFFECEAE2)
-val AlabasterHairline = Color(0xFFDDD9CE)
+val AlabasterSoft = Color(0xFFF0F3FA)
+val AlabasterHairline = Color(0xFFE2E8F3)
 
-val ObsidianInk = Color(0xFF101B1A)
-val StoneMuted = Color(0xFF536360)
-val StoneSubtle = Color(0xFF83928F)
+val ObsidianInk = Color(0xFF17233D)
+val StoneMuted = Color(0xFF66738D)
+val StoneSubtle = Color(0xFF8995AA)
 
 // Burnished Marigold Accent Palette
 val Marigold = Color(0xFFD97706)
