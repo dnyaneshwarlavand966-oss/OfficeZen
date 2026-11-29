@@ -34,6 +34,15 @@ class OfficeZenNavigationAndThemeTest {
   val composeRule = createComposeRule()
 
   @Test
+  fun primaryNavigation_usesClearEnglishAndMarathiLabels() {
+    val english = buildPrimaryDestinations(AppLocalization.forLanguage("en"))
+    val marathi = buildPrimaryDestinations(AppLocalization.forLanguage("mr"))
+
+    assertEquals(listOf("Home", "People", "Office Work", "More"), english.map { it.label })
+    assertEquals(listOf("मुख्यपृष्ठ", "कर्मचारी", "कार्यालय काम", "अधिक"), marathi.map { it.label })
+  }
+
+  @Test
   fun resolveNavigationChromeMode_matchesCompactMediumExpandedBreakpoints() {
     assertEquals(NavigationChromeMode.BOTTOM_BAR, resolveNavigationChromeMode(360f))
     assertEquals(NavigationChromeMode.BOTTOM_BAR, resolveNavigationChromeMode(599f))
